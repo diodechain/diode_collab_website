@@ -3,6 +3,8 @@ title: How Diode works.
 layout: page
 class: header--white
 permalink: /how-it-works/
+canonical_url: https://diode.io/how-it-works/
+sitemap: false
 redirect_from:
 - /resources/
 - /resources/how-it-works/

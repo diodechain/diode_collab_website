@@ -2,6 +2,7 @@
 title: Альтернатива Telegram без центрального сервера — Diode Collab
 description: "Diode Collab — p2p-альтернатива Telegram без центрального сервера, который можно заблокировать. Сквозное шифрование по умолчанию. Номер телефона не нужен."
 layout: page-collab-a
+lang: ru
 permalink: /alternativa-telegram/
 
 collab_a_hero:
@@ -84,7 +85,10 @@ collab_a_hero:
     <img src="{{ 'home/phone-outline.png' | prepend: site.path.images | relative_url }}" class="collab-a-graphic2" type="image/svg+xml" aria-hidden="true"></object>
     <img src="{{ 'home/phone-outline-bg.png' | prepend: site.path.images | relative_url }}" class="collab-a-graphic2-bg" type="image/svg+xml" aria-hidden="true"></object>
     <div class="collab-a-line-top"></div>
-    <img src="{{ 'home/in-phone-recording.gif' | prepend: site.path.images | relative_url }}" alt="" class="collab-a-img collab-a-mobile-chat" />
+    <video class="collab-a-img collab-a-mobile-chat" autoplay loop muted playsinline preload="metadata" poster="{{ 'home/in-phone-recording-poster.webp' | prepend: site.path.images | relative_url }}" aria-hidden="true">
+      <source src="{{ 'home/in-phone-recording.webm' | prepend: site.path.images | relative_url }}" type="video/webm">
+      <source src="{{ 'home/in-phone-recording.mp4' | prepend: site.path.images | relative_url }}" type="video/mp4">
+    </video>
   </div>
 
   <div class="collab-a-col-right">

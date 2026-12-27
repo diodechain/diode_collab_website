@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Free ngrok Alternative
+canonical_url: https://diode.io/blog/free-ngrok-alternative
+sitemap: false
 date: 2022-06-01 14:44
 categories: [Diode CLI, Web3, Diode Network]
 tags: [Web3, Self-Custody, Decentralization, Free ngrok Alternative, Development]

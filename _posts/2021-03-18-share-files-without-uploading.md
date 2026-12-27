@@ -1,6 +1,8 @@
 ---
 layout: post
 title: File Sharing Without Uploading to the Cloud
+canonical_url: https://diode.io/blog/share-files-without-uploading
+sitemap: false
 date: 2021-03-18 13:12
 categories: [Diode Drive]
 tags: [Diode, Diode Drive, File]

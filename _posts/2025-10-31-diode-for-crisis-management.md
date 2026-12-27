@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Security and Crisis Management Platform with Diode
+canonical_url: https://diode.io/blog/diode-for-crisis-management
+sitemap: false
 description: What are the top 3 types of projects and people using Diode Collab?
 date: 2025-10-31 12:00
 categories: [Diode, Security]

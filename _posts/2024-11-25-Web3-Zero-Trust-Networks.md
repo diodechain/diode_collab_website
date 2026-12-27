@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Web3 Zero Trust Networks
+canonical_url: https://diode.io/blog/Web3-Zero-Trust-Networks
+sitemap: false
 description: Web3 Zero Trust Networks
 date: 2024-11-25 12:00
 categories: [Diode, Security, Web3, Zero Trust, Blockchain]

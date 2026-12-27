@@ -3,6 +3,8 @@ title: Diode CLI
 layout: page
 class: header--white
 permalink: /products/cli/
+canonical_url: https://diode.io/products/cli/
+sitemap: false
 redirect_from:
 - /products/diode-cli/
 - /solutions/cli/

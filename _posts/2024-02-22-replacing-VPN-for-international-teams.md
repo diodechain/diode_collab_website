@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Replacing VPN For International Teams
+canonical_url: https://diode.io/blog/replacing-VPN-for-international-teams
+sitemap: false
 description: VPN replacement, replacing VPN, replace VPN internationally, international teams
 date: 2024-02-22 16:00
 categories: [Diode]

@@ -3,6 +3,8 @@ title: Diode Network
 layout: page
 class: header--white
 permalink: /products/network/
+canonical_url: https://diode.io/products/network/
+sitemap: false
 redirect_from:
 - /products/diode-network/
 - /solutions/network/

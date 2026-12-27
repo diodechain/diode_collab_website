@@ -3,6 +3,8 @@ title: Diode Affiliate Agreement
 layout: page
 class: header--dark
 permalink: /affiliate/
+canonical_url: https://diode.io/affiliate/
+sitemap: false
 redirect_from:
 
 ### Hero

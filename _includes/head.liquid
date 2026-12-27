@@ -3,7 +3,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="{% if page.robots %}{{ page.robots }}{% elsif page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}">
 
     <!-- SEO -->
     {%- seo -%}
@@ -11,6 +11,8 @@
     <!-- Stylesheet -->
     <link href="{{ "style.css" | prepend: site.path.styles | relative_url }}" rel="stylesheet">
     {%- if page.layout == 'page-collab-a' -%}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
     {%- endif -%}
 

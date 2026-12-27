@@ -3,6 +3,8 @@ title: Solutions
 layout: page
 class: header--dark
 permalink: /products/
+canonical_url: https://diode.io/products/
+sitemap: false
 redirect_from:
 - /solutions/
 - /solutions/asset-management/

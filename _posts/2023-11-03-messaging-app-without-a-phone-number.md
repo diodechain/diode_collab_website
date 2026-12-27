@@ -1,7 +1,9 @@
 ---
 layout: post
 title: Messaging App Without A Phone Number
-description: messaging app without a phone number, decentralized messaging app, decentralized discord
+description: "Looking for a messaging app without a phone number? Diode Collab offers free, E2EE chat, file sharing, and private zones—no phone, email, or PII required."
+canonical_url: https://diode.io/blog/messaging-app-without-a-phone-number
+sitemap: false
 date: 2023-11-03 13:45
 categories: [Security]
 tags: [Security]

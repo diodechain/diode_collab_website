@@ -3,6 +3,8 @@ title: Privacy Policy
 layout: page
 class: header--dark
 permalink: /privacy-policy/
+canonical_url: https://diode.io/privacy-policy/
+sitemap: false
 
 
 ### Hero

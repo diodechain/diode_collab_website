@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Diode Collab vs. Signal
+canonical_url: https://diode.io/blog/diode-collab-vs-signal
+sitemap: false
 description: What are the top 3 types of projects and people using Diode Collab?
 date: 2025-08-20 12:00
 categories: [Diode, Security]

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Does VPN Protect Me? 
+canonical_url: https://diode.io/blog/does-vpn-protect-my-information
+sitemap: false
 description: How Diode improves on the privacy of VPN services
 date: 2024-09-29 12:00
 categories: [Diode, Security]
