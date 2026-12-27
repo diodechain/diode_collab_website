@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Relcaim Family Privacy with Diode
+canonical_url: https://diode.io/blog/reclaim-family-privacy
+sitemap: false
 description: Relcaim Family Privacy
 date: 2025-12-04 12:00
 categories: [Diode, Security]

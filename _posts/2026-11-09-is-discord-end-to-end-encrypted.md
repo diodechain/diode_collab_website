@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Is Discord End-to-End Encrypted?
-description: Discord text chat is not end-to-end encrypted. Voice and video calls now use DAVE by default; messages still stay readable for safety, search, and features.
+title: "Is Discord End-to-End Encrypted? Text vs. Voice (2026)"
+description: "No for text chats & DMs—Discord stores and can read them. Yes for most voice & video calls via DAVE. See what stays exposed and private alternatives."
 date: 2026-11-09 07:00
 categories: [Diode, Security]
 tags: [Diode, Diode Collab, Discord, Encryption, E2EE, Privacy, Collaboration]
@@ -13,7 +13,7 @@ image: assets/img/blog/is-discord-end-to-end-encrypted.jpg
 
 **No for text. Yes for most voice and video.** Discord text chat, in server channels and in direct messages, is not end-to-end encrypted. Discord stores those messages and can read them. Voice and video are a separate system. On May 18, 2026, Discord said that as of early March 2026 every voice and video call in direct messages, group DMs, voice channels, and Go Live streams is end-to-end encrypted by default, with no opt-in. Stage channels are the exception. The same post says Discord has no current plans to extend end-to-end encryption to text.
 
-A lock icon on a call does not cover channel history, the DM, or files in the chat. If the operator must be unable to read team messages, Discord text does not meet that bar. Related reads: [Is Slack end-to-end encrypted?](/blog/is-slack-end-to-end-encrypted), [Is Microsoft Teams end-to-end encrypted?](/blog/is-microsoft-teams-end-to-end-encrypted), and [a secure Discord alternative](/blog/diode-collab-a-secure-discord-alternative).
+A lock icon on a call does not cover channel history, the DM, or files in the chat. If the operator must be unable to read team messages, Discord text does not meet that bar. Need true E2EE for team chat, files, and calls? [Try Diode Collab free](/download/)—keys stay on your devices, no phone number required. Related reads: [Is Slack end-to-end encrypted?](/blog/is-slack-end-to-end-encrypted), [Is Microsoft Teams end-to-end encrypted?](/blog/is-microsoft-teams-end-to-end-encrypted), and [a secure Discord alternative](/blog/diode-collab-a-secure-discord-alternative).
 
 ## Transport Encryption, Encryption at Rest, and End-to-End Encryption
 

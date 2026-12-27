@@ -1,5 +1,6 @@
 ---
 title: Pricing
+description: "Diode Collab pricing for teams and businesses: Group ($3/user), Team ($10/user), and Business ($15/user). E2EE chat, file sharing, and zero-trust VPN."
 layout: page
 class: header--dark
 permalink: /pricing/

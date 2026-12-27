@@ -3,6 +3,8 @@ title: About
 layout: page
 class: header--dark
 permalink: /about/
+canonical_url: https://diode.io/about/
+sitemap: false
 redirect_from:
 - /resources/about/
 

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: Diode Collab vs. Slack, Discord, and Teams
+canonical_url: https://diode.io/blog/diode-collab-vs-discord-slack-teams
+sitemap: false
 description: Diode Collab compared to Slack, Discord, and Microsoft Teams
 date: 2025-03-13 02:21
 categories: [Diode, Security]

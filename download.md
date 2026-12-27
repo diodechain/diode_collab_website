@@ -1,5 +1,6 @@
 ---
 title: Download Center
+description: "Download Diode Collab for macOS, Windows, Linux, Raspberry Pi, iOS, and Android. Free to start with no phone number, email, or cloud account required."
 layout: page
 class: header--dark
 permalink: /download/

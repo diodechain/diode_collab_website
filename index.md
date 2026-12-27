@@ -1,5 +1,6 @@
 ---
 title: Privacy-first Collaboration & Remote Access
+description: "Private team collaboration without cloud servers, accounts, or PII. Get E2EE messaging, file sharing, and zero-trust VPN with Diode Collab."
 layout: page-collab-a
 redirect_from:
   - /newsletter/welcome.html

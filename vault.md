@@ -3,6 +3,8 @@ title: Diode Vault
 layout: page
 class: header--white
 permalink: /products/vault/
+canonical_url: https://diode.io/products/vault/
+sitemap: false
 redirect_from:
 - /solutions/vault/
 

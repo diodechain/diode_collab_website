@@ -1,5 +1,6 @@
 ---
 title: Diode Collab&trade;
+description: "Diode Collab combines end-to-end encrypted messaging, file sharing, and remote access in one local-first app—no vendor servers or personal data required."
 layout: page
 class: header--white
 permalink: /products/collab/

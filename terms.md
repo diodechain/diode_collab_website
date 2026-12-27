@@ -3,6 +3,8 @@ title: Master Services Agreement
 layout: page
 class: header--dark
 permalink: /terms/
+canonical_url: https://diode.io/terms/
+sitemap: false
 redirect_from:
 - /msa/
 
