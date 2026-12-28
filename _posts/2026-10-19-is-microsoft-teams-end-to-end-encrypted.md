@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Is Microsoft Teams End-to-End Encrypted?
-description: Teams encrypts chats and files in transit and at rest, but they are not end-to-end encrypted. See where Teams E2EE applies and who can still read messages.
+title: "Is Microsoft Teams End-to-End Encrypted? Chats vs. Calls (2026)"
+description: "No for Teams chats or files—Microsoft holds the keys by default. Call E2EE is opt-in only. See who can read messages and true E2EE alternatives."
 date: 2026-10-19 07:00
 categories: [Diode, Security]
 tags: [Diode, Diode Collab, Microsoft Teams, Encryption, E2EE, Privacy, Collaboration, Slack Alternative]
@@ -15,7 +15,7 @@ image: assets/img/blog/is-microsoft-teams-end-to-end-encrypted.jpg
 
 End-to-end encryption in Teams is a media feature. It covers opt-in one-to-one VoIP calls, and scheduled meetings when the organizer has Teams Premium and turns E2EE on. It protects audio, video, and video-based screen sharing, not chat. Turning it on disables recording, live captions, and transcription. In an E2EE meeting it also disables Microsoft 365 Copilot in meetings and events.
 
-For ordinary Teams chat, Microsoft 365 is inside the trust boundary. See [Is Slack end-to-end encrypted?](/blog/is-slack-end-to-end-encrypted) and [Can Slack read my messages?](/blog/can-slack-read-my-messages).
+For ordinary Teams chat, Microsoft 365 is inside the trust boundary. Need true E2EE for team chat, files, and calls? [Try Diode Collab free](/download/)—keys stay on your devices, no phone number required. See also [Is Slack end-to-end encrypted?](/blog/is-slack-end-to-end-encrypted) and [Can Slack read my messages?](/blog/can-slack-read-my-messages).
 
 ## What End-to-End Encryption Means
 
