@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Can Your Boss Read Your Slack DMs? (2026 Export Rules)"
-description: "Yes on Business+ and Enterprise after owner export approval; Free and Pro require legal process or consent. See what Slack admins can export and read."
+description: "Yes on Business+ and Enterprise with approved export; Free and Pro need legal process, consent, or a legal right. See what Slack admins can export."
 date: 2026-12-07 09:00:00 +0100
 categories: [Diode, Security]
 tags: [Diode, Diode Collab, Slack, Privacy, Encryption, E2EE, Collaboration]
@@ -13,7 +13,7 @@ image: assets/img/blog/can-my-boss-read-my-slack-messages.jpg
 
 **Yes, on Business+ and Enterprise, once Slack has approved the export.** A workspace owner or an org owner can then download private channels and direct messages, including one-to-one DMs. The title "manager" does not grant that. An ordinary member cannot open a DM they are not in, and neither can a workspace admin. On Free and Pro, owners and admins export public channels as a routine action. An export of private channels and DMs is a separate application. [Slack's guide](https://slack.com/help/articles/204897248-Guide-to-Slack-import-and-export-tools) says Slack rejects it unless the owner shows valid legal process, the members' consent, or a requirement or right under applicable law.
 
-This post is about the employer. Whether Slack the company can process message content is a different question, covered in [Can Slack read my messages?](/blog/can-slack-read-my-messages). The plan rules below are from that guide and from [Export your workspace data](https://slack.com/help/articles/201658943-Export-your-workspace-data). Want team chat with no admin DM export or vendor archive? [Try Diode Collab free](/download/)—keys stay on your devices.
+This post is about the employer. Whether Slack the company can process message content is a different question, covered in [Can Slack read my messages?](/blog/can-slack-read-my-messages). The plan rules below are from that guide and from [Export your workspace data](https://slack.com/help/articles/201658943-Export-your-workspace-data). Want team chat with no admin DM export or vendor archive? [Try Diode Collab](/download/)—keys stay on your devices (paid plans from $3/user/mo).
 
 ## What an admin can see without exporting
 
